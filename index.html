@@ -75,14 +75,23 @@ h2{font-size:clamp(1.7rem,3.6vw,2.4rem);line-height:1.3;letter-spacing:-.02em;ma
 
 /* ---------- Tester banner ---------- */
 .test-banner{padding:clamp(28px,5vw,48px);border-radius:28px;background:linear-gradient(115deg,#b5fa77,#8fe83f 65%,#c8ff9d);color:#14200d;position:relative;overflow:hidden}
-.test-banner::after{content:"TEST";position:absolute;right:-12px;bottom:-70px;font-size:clamp(7rem,18vw,13rem);font-weight:700;letter-spacing:-.06em;color:rgba(20,32,13,.07);pointer-events:none}
-.test-inner{position:relative;z-index:1;max-width:740px}
+.test-banner::after{content:"TEST";position:absolute;right:-12px;top:-40px;font-size:clamp(7rem,18vw,13rem);font-weight:700;letter-spacing:-.06em;color:rgba(20,32,13,.07);pointer-events:none}
+.test-inner{position:relative;z-index:1}
+.test-inner > h2,.test-inner > p,.test-inner > .points{max-width:740px}
 .pill{display:inline-block;border:1px solid rgba(20,32,13,.28);border-radius:999px;padding:4px 11px;font-size:.72rem;font-weight:700;letter-spacing:.13em}
 .test-banner h2{font-size:clamp(1.9rem,4.2vw,2.9rem);line-height:1.25;margin:14px 0 10px}
 .test-banner p{margin:0;color:rgba(20,32,13,.8)}
 .points{display:flex;flex-wrap:wrap;gap:8px 22px;margin:18px 0 22px;font-size:.87rem;font-weight:700}
 .points span::before{content:"✓";margin-right:7px}
 .btn-dark{background:#14200d;color:#fff}
+
+.bsteps-label{font-size:.72rem;font-weight:700;letter-spacing:.16em;color:rgba(20,32,13,.6);margin:4px 0 10px}
+.bsteps{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.bstep{padding:16px 18px;border-radius:16px;background:rgba(20,32,13,.07);border:1px solid rgba(20,32,13,.14)}
+.bstep-no{font-size:.72rem;font-weight:700;letter-spacing:.12em;color:rgba(20,32,13,.55)}
+.bstep h3{font-size:.98rem;margin:4px 0 4px;color:#14200d}
+.test-banner .bstep p{font-size:.84rem;line-height:1.65}
+.test-banner .bnote{font-size:.78rem;margin:12px 0 20px;color:rgba(20,32,13,.7)}
 
 /* ---------- Cards ---------- */
 .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px}
@@ -97,13 +106,6 @@ h2{font-size:clamp(1.7rem,3.6vw,2.4rem);line-height:1.3;letter-spacing:-.02em;ma
 .card-link{margin-top:auto;padding-top:18px;color:var(--lime);font-weight:700;font-size:.87rem}
 .card-link .arrow{display:inline-block;transition:transform .2s}
 .card:hover .card-link .arrow{transform:translateX(4px)}
-
-/* ---------- Steps ---------- */
-.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
-.step{border:1px solid var(--line);border-radius:var(--radius);padding:22px;background:var(--surface)}
-.step-no{font-size:.75rem;color:var(--lime);font-weight:700;letter-spacing:.15em}
-.step h3{font-size:1rem;margin:8px 0 5px}
-.step p{font-size:.86rem;color:var(--muted);margin:0}
 
 /* ---------- About ---------- */
 .about{display:grid;grid-template-columns:1fr 1fr;gap:30px;padding:32px;border:1px solid var(--line);border-radius:26px;background:rgba(255,255,255,.02)}
@@ -128,7 +130,7 @@ footer a:hover{color:var(--lime)}
   .hero-logo img{width:150px}
   .section-head{display:block}
   .section-desc{margin-top:10px}
-  .steps,.about{grid-template-columns:1fr}
+  .bsteps,.about{grid-template-columns:1fr}
   section{padding:40px 0}
 }
 @media(max-width:560px){
@@ -184,6 +186,13 @@ footer a:hover{color:var(--lime)}
       <h2 data-i18n="tb_title">アプリのテストに<br>参加してみませんか？</h2>
       <p data-i18n="tb_text">正式公開に向けて、Androidアプリを試してくださる方を募集しています。特別な知識や難しい操作は必要ありません。実際に使って、気づいたことを教えてください。</p>
       <div class="points"><span data-i18n="tb_p1">参加無料</span><span data-i18n="tb_p2">Android端末があればOK</span><span data-i18n="tb_p3">専門知識不要</span></div>
+      <div class="bsteps-label">HOW TO JOIN</div>
+      <div class="bsteps">
+        <div class="bstep"><div class="bstep-no">01</div><h3 data-i18n="s1_t">参加条件を確認</h3><p data-i18n="s1_d">Android端末やテスト期間など、アプリごとの条件をご確認ください。</p></div>
+        <div class="bstep"><div class="bstep-no">02</div><h3 data-i18n="s2_t">テストに登録</h3><p data-i18n="s2_d">詳細ページにあるGoogleグループ・テスト参加ページの案内に沿って登録します。</p></div>
+        <div class="bstep"><div class="bstep-no">03</div><h3 data-i18n="s3_t">アプリを試す</h3><p data-i18n="s3_d">インストールして実際に使ってみてください。気づいた点は各ページの案内に沿ってお知らせください。</p></div>
+      </div>
+      <p class="bnote" data-i18n="hj_note">Googleグループへの参加やテスト登録は、Google Playで使用しているGoogleアカウントで行ってください。</p>
       <a class="btn btn-dark" href="#tester-apps" data-i18n="tb_btn">募集中のアプリを選ぶ ↓</a>
     </div></div>
   </div>
@@ -196,6 +205,12 @@ footer a:hover{color:var(--lime)}
       <p class="section-desc" data-i18n="ta_desc">気になるアプリを選び、詳細ページの案内に沿ってご参加ください。参加条件やテスト手順はアプリごとに確認できます。</p>
     </div>
     <div class="cards">
+      <a class="card" href="iwakansensor/">
+        <div class="card-top"><img class="app-icon" src="icons/iwakansensor.png" alt=""><span class="status" data-i18n="st_test">テスター募集中</span></div>
+        <h3 data-i18n="iwakan_name">違和感センサー</h3>
+        <p data-i18n="iwakan_desc">スマートフォンのセンサーを使い、空間の変化を観測・記録するアプリ。</p>
+        <span class="card-link"><span data-i18n="lnk_test">募集内容・参加方法を見る</span> <span class="arrow">→</span></span>
+      </a>
       <a class="card" href="mp3otosoroe/">
         <div class="card-top"><img class="app-icon" src="icons/mp3otosoroe.png" alt=""><span class="status" data-i18n="st_test">テスター募集中</span></div>
         <h3 data-i18n="mp3_name">MP3オトソロエ</h3>
@@ -206,12 +221,6 @@ footer a:hover{color:var(--lime)}
         <div class="card-top"><img class="app-icon" src="icons/yohaku.png" alt=""><span class="status" data-i18n="st_test">テスター募集中</span></div>
         <h3 data-i18n="yohaku_name">余白：白と黒の静寂タイマー</h3>
         <p data-i18n="yohaku_desc">音も振動もない、白と黒だけの集中タイマー。静かな画面の変化で時間の流れを感じられます。</p>
-        <span class="card-link"><span data-i18n="lnk_test">募集内容・参加方法を見る</span> <span class="arrow">→</span></span>
-      </a>
-      <a class="card" href="iwakansensor/">
-        <div class="card-top"><img class="app-icon" src="icons/iwakansensor.png" alt=""><span class="status" data-i18n="st_test">テスター募集中</span></div>
-        <h3 data-i18n="iwakan_name">違和感センサー</h3>
-        <p data-i18n="iwakan_desc">スマートフォンのセンサーを使い、空間の変化を観測・記録するアプリ。</p>
         <span class="card-link"><span data-i18n="lnk_test">募集内容・参加方法を見る</span> <span class="arrow">→</span></span>
       </a>
     </div>
@@ -239,21 +248,6 @@ footer a:hover{color:var(--lime)}
         <span class="card-link"><span data-i18n="lnk_app">アプリ詳細を見る</span> <span class="arrow">→</span></span>
       </a>
     </div>
-  </div>
-</section>
-
-<section>
-  <div class="wrap">
-    <div class="section-head">
-      <div><div class="section-label">HOW TO JOIN</div><h2 data-i18n="hj_title">テスト参加はかんたん</h2></div>
-      <p class="section-desc" data-i18n="hj_desc">参加方法は各アプリの詳細ページに記載しています。基本的な流れは次の3ステップです。</p>
-    </div>
-    <div class="steps">
-      <div class="step"><div class="step-no">STEP 01</div><h3 data-i18n="s1_t">参加条件を確認</h3><p data-i18n="s1_d">Android端末やテスト期間など、アプリごとの条件をご確認ください。</p></div>
-      <div class="step"><div class="step-no">STEP 02</div><h3 data-i18n="s2_t">テストに登録</h3><p data-i18n="s2_d">詳細ページにあるGoogleグループ・テスト参加ページの案内に沿って登録します。</p></div>
-      <div class="step"><div class="step-no">STEP 03</div><h3 data-i18n="s3_t">アプリを試す</h3><p data-i18n="s3_d">インストールして実際に使ってみてください。気づいた点は各ページの案内に沿ってお知らせください。</p></div>
-    </div>
-    <p class="note" data-i18n="hj_note">Googleグループへの参加やテスト登録は、Google Playで使用しているGoogleアカウントで行ってください。</p>
   </div>
 </section>
 
@@ -315,8 +309,6 @@ footer a:hover{color:var(--lime)}
     smile_desc: "A game and training app using your facial expressions.",
     dj_name: "DJ Asobi",
     dj_desc: "A DJ app for scratching and mixing on two turntables.",
-    hj_title: "Joining a test is easy",
-    hj_desc: "Details are on each app's page. The basic flow takes three steps.",
     s1_t: "Check the requirements",
     s1_d: "Check each app's requirements, such as Android device and test period.",
     s2_t: "Sign up for the test",
