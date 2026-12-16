@@ -142,6 +142,73 @@ footer a:hover{color:var(--lime)}
   .actions .btn{width:100%}
   .about{padding:22px}
 }
+
+/* ----- 2026-12 改修 ----- */
+h1{font-size:clamp(1.9rem,3.6vw,3rem);line-height:1.3;letter-spacing:-.02em;margin:14px 0}
+.hero{padding:56px 0 44px}
+.hero-logo{min-height:260px}
+.hero-logo img{width:min(170px,48%)}
+.text-link{display:inline-flex;align-items:center;min-height:48px;padding:0 6px;color:var(--muted);text-decoration:none;font-size:.9rem;font-weight:700}
+.text-link:hover{color:var(--lime)}
+.test-banner{background:rgba(143,232,63,.05);border:1px solid rgba(143,232,63,.35);color:var(--text)}
+.test-banner::after{display:none}
+.test-banner h2{font-size:clamp(1.5rem,3vw,2.1rem);margin:0 0 10px}
+.test-banner p{color:var(--muted)}
+.points span::before{color:var(--lime)}
+.bsteps-label{color:var(--lime)}
+.bstep{background:rgba(255,255,255,.03);border:1px solid var(--line)}
+.bstep-no{color:var(--lime)}
+.bstep h3{color:var(--text)}
+.test-banner .bstep p,.test-banner .bnote{color:var(--muted)}
+.test-banner .btn-dark{background:var(--lime);color:#10170c}
+.about{border:0;background:none;padding:8px 0 0;border-top:1px solid var(--line);border-radius:0;padding-top:32px}
+.about h2{font-size:clamp(1.35rem,2.4vw,1.75rem)}
+@media(max-width:760px){.hero{padding:32px 0 28px}h1{font-size:1.85rem}.test-banner{padding:24px 20px}}
+@media(max-width:560px){.actions{gap:4px}.actions .text-link{width:100%;justify-content:center;min-height:40px}}
+
+/* ----- 2026-12 改修 ----- */
+.actions{margin-top:18px}
+.text-link{padding:0}
+.test-banner{border:1px solid var(--lime)}
+@media(max-width:560px){.actions .text-link{width:auto;justify-content:flex-start;min-height:40px}}
+
+/* ----- 2026-12 改修 ----- */
+.test-banner{background:#9bee55;border:1px solid #9bee55;color:#14200d}
+.test-banner h2{color:#14200d}
+.test-banner p,.test-banner .bstep p,.test-banner .bnote{color:rgba(20,32,13,.78)}
+.points span::before{color:#14200d}
+.bsteps-label{color:rgba(20,32,13,.6)}
+.bstep{background:rgba(20,32,13,.07);border:1px solid rgba(20,32,13,.16)}
+.bstep-no{color:rgba(20,32,13,.55)}
+.bstep h3{color:#14200d}
+.test-banner .btn-dark{background:#14200d;color:#fff}
+.actions .btn-primary{justify-content:center;text-align:center}
+@media(max-width:560px){.actions .btn-primary{width:100%}}
+
+/* ----- 2026-12 改修 ----- */
+.btn-outline{border:1px solid var(--lime);color:var(--lime);background:transparent;justify-content:center;text-align:center}
+.btn-outline:hover{background:rgba(143,232,63,.1)}
+@media(max-width:560px){.actions .btn-outline{width:100%}}
+
+/* ----- 2026-12 改修 ----- */
+.test-banner h2{margin-bottom:8px}
+.points{margin:14px 0 18px}
+.flow{list-style:none;padding:0;margin:0;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.flow li{display:flex;align-items:center;gap:8px;padding:8px 14px 8px 8px;border-radius:999px;background:rgba(20,32,13,.08);font-size:.88rem;font-weight:700;color:#14200d}
+.flow li b{display:grid;place-items:center;width:24px;height:24px;border-radius:50%;background:#14200d;color:#9bee55;font-size:.75rem}
+.flow li + li::before{content:"→";margin:0 4px 0 -2px;color:rgba(20,32,13,.5);order:-1;display:none}
+.flow li:not(:last-child)::after{content:"→";margin-left:12px;color:rgba(20,32,13,.45)}
+.test-banner .bnote{margin:12px 0 18px}
+@media(max-width:560px){
+  .flow{flex-direction:column;align-items:stretch;gap:6px}
+  .flow li{border-radius:12px}
+  .flow li:not(:last-child)::after{content:none}
+}
+
+.assure{max-width:740px;margin:14px 0 0;padding:12px 16px;border-radius:12px;background:rgba(255,255,255,.35);border:1px solid rgba(20,32,13,.12)}
+.test-banner .assure p{margin:0;font-size:.84rem;line-height:1.7;color:#1d2b14}
+.assure b{color:#14200d}
+.test-banner .bnote{margin:10px 0 18px}
 </style>
 </head>
 <body>
@@ -168,10 +235,9 @@ footer a:hover{color:var(--lime)}
     <div>
       <div class="kicker">Independent Software Studio</div>
       <h1 data-i18n="hero_title">アイデアを、<br><span>使えるアプリに。</span></h1>
-      <p class="lead" data-i18n="hero_lead">日常を少し便利にするツールから、ちょっと変わった発想のアプリまで。Harissa Labは、独自のアイデアを形にし、使う人の声を聞きながら育てていくソフトウェアスタジオです。</p>
+      <p class="lead" data-i18n="hero_lead">日常を少し便利にするツールから、ちょっと変わった発想のアプリまで。</p>
       <div class="actions">
-        <a class="btn btn-primary" href="#tester-apps" data-i18n="hero_btn1">テスター募集中のアプリを見る →</a>
-        <a class="btn btn-ghost" href="#apps" data-i18n="hero_btn2">アプリ一覧</a>
+        <a class="btn btn-outline" href="#apps" data-i18n="hero_btn2">公開中のアプリ →</a>
       </div>
     </div>
     <div class="hero-logo"><img src="brand/harissa-lab_logo.svg" alt="H.L Harissa Lab"></div>
@@ -181,17 +247,18 @@ footer a:hover{color:var(--lime)}
 <section id="testers">
   <div class="wrap">
     <div class="test-banner"><div class="test-inner">
-      <span class="pill">TESTERS WANTED / ANDROID</span>
       <h2 data-i18n="tb_title">アプリのテストに<br>参加してみませんか？</h2>
-      <p data-i18n="tb_text">正式公開に向けて、Androidアプリを試してくださる方を募集しています。特別な知識や難しい操作は必要ありません。実際に使って、気づいたことを教えてください。</p>
+      <p data-i18n="tb_text">正式公開に向けて、Androidアプリを試してくださる方を募集しています。</p>
       <div class="points"><span data-i18n="tb_p1">参加無料</span><span data-i18n="tb_p2">Android端末があればOK</span><span data-i18n="tb_p3">専門知識不要</span></div>
-      <div class="bsteps-label">HOW TO JOIN</div>
-      <div class="bsteps">
-        <div class="bstep"><div class="bstep-no">01</div><h3 data-i18n="s1_t">参加条件を確認</h3><p data-i18n="s1_d">Android端末やテスト期間など、アプリごとの条件をご確認ください。</p></div>
-        <div class="bstep"><div class="bstep-no">02</div><h3 data-i18n="s2_t">テストに登録</h3><p data-i18n="s2_d">詳細ページにあるGoogleグループ・テスト参加ページの案内に沿って登録します。</p></div>
-        <div class="bstep"><div class="bstep-no">03</div><h3 data-i18n="s3_t">アプリを試す</h3><p data-i18n="s3_d">インストールして実際に使ってみてください。気づいた点は各ページの案内に沿ってお知らせください。</p></div>
+      <ol class="flow">
+        <li><b>1</b><span data-i18n="s1_t">Googleグループに参加</span></li>
+        <li><b>2</b><span data-i18n="s2_t">テスターに登録</span></li>
+        <li><b>3</b><span data-i18n="s3_t">アプリをインストール</span></li>
+      </ol>
+      <div class="assure">
+        <p data-i18n="as_text"><b>Googleグループについて</b>　テスト版を届ける相手を登録するための「参加者リスト」です。投稿ややり取りは必要なく、合わないと感じたらいつでも退出できます。</p>
       </div>
-      <p class="bnote" data-i18n="hj_note">Googleグループへの参加やテスト登録は、Google Playで使用しているGoogleアカウントで行ってください。</p>
+      <p class="bnote" data-i18n="hj_note">※ Google Playと同じGoogleアカウントで参加してください。</p>
       <a class="btn btn-dark" href="#tester-apps" data-i18n="tb_btn">募集中のアプリを選ぶ ↓</a>
     </div></div>
   </div>
@@ -280,11 +347,10 @@ footer a:hover{color:var(--lime)}
     nav_apps: "Apps",
     nav_test: "Testers wanted ↗",
     hero_title: "Ideas, turned into<br><span>useful apps.</span>",
-    hero_lead: "From small tools that make everyday life a little easier to apps built on unusual ideas. Harissa Lab is a software studio that shapes original ideas into apps and keeps improving them with feedback from the people who use them.",
-    hero_btn1: "See apps looking for testers →",
-    hero_btn2: "All apps",
+    hero_lead: "From small everyday tools to apps built on unusual ideas.",
+    hero_btn2: "Released apps →",
     tb_title: "Help us test<br>our apps",
-    tb_text: "We're looking for people to try our Android apps before their official release. No special knowledge or difficult steps needed — just use the app and tell us what you notice.",
+    tb_text: "We're looking for people to try our Android apps before their official release.",
     tb_p1: "Free to join",
     tb_p2: "Any Android device",
     tb_p3: "No expertise needed",
@@ -308,13 +374,11 @@ footer a:hover{color:var(--lime)}
     smile_desc: "A game and training app using your facial expressions.",
     dj_name: "DJ Asobi",
     dj_desc: "A DJ app for scratching and mixing on two turntables.",
-    s1_t: "Check the requirements",
-    s1_d: "Check each app's requirements, such as Android device and test period.",
-    s2_t: "Sign up for the test",
-    s2_d: "Follow the Google Group and test sign-up links on the app's page.",
-    s3_t: "Try the app",
-    s3_d: "Install it and use it. Let us know what you notice, as described on each page.",
-    hj_note: "Join the Google Group and sign up for the test with the same Google account you use on Google Play.",
+    s1_t: "Join the Google Group",
+    s2_t: "Become a tester",
+    s3_t: "Install the app",
+    hj_note: "* Join with the same Google account you use on Google Play.",
+    as_text: "<b>About the Google Group</b>　It's simply a list of testers used to deliver the test version. No posting or discussion is needed, and you can leave anytime if it's not for you.",
     ab_title: "Build small,<br>grow with users.",
     ab_text: "Harissa Lab is an independent software studio that plans and develops mainly Android apps. We value simplicity, practicality, and experiences that feel a little new.",
     v1: "Turn small everyday inconveniences and questions into ideas",
