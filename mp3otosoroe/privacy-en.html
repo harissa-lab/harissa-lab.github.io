@@ -4,16 +4,16 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=BIZ+UDPGothic:wght@400;700&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#0b1120;--surface:#0f172a;--border:rgba(148,163,184,.14);--border-strong:rgba(148,163,184,.28);--text:#f1f5f9;--body:#cbd5e1;--muted:#94a3b8;--subtle:#64748b;--accent:#ff5a3d;--link:#ff7a5c}
+:root{--bg:#080b09;--surface:#111713;--border:rgba(220,239,224,.13);--border-strong:rgba(220,239,224,.26);--text:#f3f6f1;--body:#d3dbd4;--muted:#aab5ac;--subtle:#75817a;--accent:#8fe83f;--link:#a6f063}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--body);font-family:"BIZ UDPGothic","BIZ UDPゴシック","Hiragino Sans","Noto Sans JP",sans-serif;line-height:1.85;-webkit-font-smoothing:antialiased}
 a{color:var(--link);text-decoration:none}
 a:hover{text-decoration:underline}
-.site-header{position:sticky;top:0;z-index:10;background:rgba(11,17,32,.75);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--border)}
+.site-header{position:sticky;top:0;z-index:10;background:rgba(8,11,9,.75);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--border)}
 .site-header .inner{max-width:960px;margin:0 auto;padding:0 24px;height:56px;display:flex;align-items:center;justify-content:space-between}
 .site-header .brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:.95rem;color:var(--text)}
-.site-header .brand img{width:26px}
+.site-header .brand img{height:28px;width:auto}
 .site-header nav a{font-size:.9rem;color:var(--muted)}
 .site-header a:hover{color:var(--text);text-decoration:none}
 main{max-width:760px;margin:0 auto;padding:28px 24px 56px}
@@ -30,15 +30,31 @@ ul{padding-left:1.3em;margin:0 0 16px}
 li{margin:.35em 0}
 li::marker{color:var(--subtle)}
 img.icon{display:block;width:80px;height:80px;border-radius:18px;border:1px solid var(--border);margin:0 0 20px}
-a.btn,a[href*="play.google.com"]{display:inline-flex;align-items:center;height:40px;padding:0 18px;margin:4px 0;background:var(--accent);color:#fff;border-radius:8px;font-weight:700;font-size:.9rem;text-decoration:none}
-a.btn:hover,a[href*="play.google.com"]:hover{background:#ff4524;text-decoration:none}
+a.btn,a[href*="play.google.com"]{display:inline-flex;align-items:center;height:40px;padding:0 18px;margin:4px 0;background:var(--accent);color:#10170c;border-radius:8px;font-weight:700;font-size:.9rem;text-decoration:none}
+a.btn:hover,a[href*="play.google.com"]:hover{background:#b4ff72;text-decoration:none}
 .site-footer{border-top:1px solid var(--border);font-size:.82rem;color:var(--subtle)}
 .site-footer .inner{max-width:960px;margin:0 auto;padding:24px}
+.tester{margin:32px 0;padding:24px;border:1px solid rgba(143,232,63,.35);border-radius:12px;background:linear-gradient(180deg,rgba(143,232,63,.08),rgba(17,23,19,.6))}
+.tester .tester-label{font-size:.75rem;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin:0 0 4px}
+.tester h2{font-size:1.35rem;margin:0 0 10px;padding:0;border:0}
+.tester h3{margin:24px 0 8px}
+.tester .steps{list-style:none;padding:0;margin:0 0 16px;counter-reset:step}
+.tester .steps li{counter-increment:step;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 14px;margin:8px 0;border:1px solid var(--border);border-radius:10px;background:rgba(8,11,9,.6)}
+.tester .step-text{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 10px;font-size:.92rem}
+.tester .step-text::before{content:counter(step);display:inline-flex;align-items:center;justify-content:center;width:24px;height:24px;border-radius:50%;background:var(--accent);color:#10170c;font-size:.8rem;font-weight:700;flex-shrink:0}
+.tester .step-text strong{color:var(--text)}
+.tester .steps a{flex-shrink:0;display:inline-flex;align-items:center;height:34px;padding:0 14px;margin:0;border:1px solid var(--border-strong);border-radius:8px;background:transparent;color:var(--text);font-size:.85rem;font-weight:700;text-decoration:none;white-space:nowrap}
+.tester .steps a:hover{border-color:var(--accent);background:rgba(143,232,63,.12);text-decoration:none}
+.tester details{margin-top:12px;font-size:.88rem}
+.tester summary{cursor:pointer;color:var(--muted)}
+.tester summary:hover{color:var(--text)}
+.tester details ul{margin-top:8px}
+@media(max-width:600px){.tester{padding:20px 16px}.tester .steps li{flex-direction:column;align-items:flex-start}.tester .steps a{margin-left:34px}}
 @media(max-width:600px){h1,main > h2{font-size:1.6rem}main{padding:24px 20px 48px}}
 </style></head>
 <body>
 <header class="site-header"><div class="inner">
-<a href="../" class="brand"><img src="../harissa-lab_mark_transparent.png" alt="">Harissa Lab</a>
+<a href="../" class="brand"><img src="../brand/harissa-lab_mark.svg" alt="">Harissa Lab</a>
 <nav><a href="../#products">Products</a></nav>
 </div></header>
 <main>
