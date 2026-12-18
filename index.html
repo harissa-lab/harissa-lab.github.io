@@ -42,6 +42,9 @@ header{position:sticky;top:0;z-index:20;background:rgba(8,11,9,.88);backdrop-fil
 .navlinks a{text-decoration:none}
 .navlinks a:hover{color:var(--lime)}
 .navlinks .nav-test{color:var(--lime);font-weight:700}
+.nav-yt{display:inline-flex;align-items:center;gap:6px}
+.yt-icon{width:18px;height:18px;flex-shrink:0}
+
 .lang{display:inline-flex;border:1px solid var(--line);border-radius:999px;padding:2px;background:rgba(255,255,255,.02)}
 .lang button{all:unset;cursor:pointer;padding:3px 10px;border-radius:999px;font-size:.74rem;font-weight:700;letter-spacing:.06em;color:var(--muted)}
 .lang button:hover{color:var(--text)}
@@ -138,6 +141,9 @@ footer a:hover{color:var(--lime)}
   .brand span{display:none}
   .navlinks{gap:12px;font-size:.78rem}
   .navlinks a:not(.nav-test){display:none}
+  .navlinks a.nav-yt{display:inline-flex}
+  .nav-yt span{display:none}
+  .yt-icon{width:22px;height:22px}
   .cards{grid-template-columns:1fr}
   .actions .btn{width:100%}
   .about{padding:22px}
@@ -219,6 +225,7 @@ h1{font-size:clamp(1.9rem,3.6vw,3rem);line-height:1.3;letter-spacing:-.02em;marg
     <nav class="navlinks" aria-label="Main">
       <a href="#apps" data-i18n="nav_apps">アプリ</a>
       <a href="#about">About</a>
+      <a class="nav-yt" href="https://www.youtube.com/@harissa-lab" target="_blank" rel="noopener" aria-label="YouTube"><svg class="yt-icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M4.5 4.5h15a3 3 0 0 1 3 3v9a3 3 0 0 1-3 3h-15a3 3 0 0 1-3-3v-9a3 3 0 0 1 3-3ZM10 8.6v6.8l5.6-3.4Z"/></svg><span>YouTube</span></a>
       <a class="nav-test" href="#testers" data-i18n="nav_test">テスター募集 ↗</a>
       <div class="lang" role="group" aria-label="Language">
         <button type="button" data-lang="ja" aria-pressed="true">JA</button>
@@ -337,7 +344,7 @@ h1{font-size:clamp(1.9rem,3.6vw,3rem);line-height:1.3;letter-spacing:-.02em;marg
 <footer>
   <div class="wrap foot">
     <span class="foot-brand"><img src="brand/harissa-lab_mark.svg" alt="">© 2026 Harissa Lab</span>
-    <span><a href="#apps" data-i18n="ft_apps">アプリ一覧</a>　·　<a href="#testers" data-i18n="ft_test">テスター募集</a></span>
+    <span><a href="#apps" data-i18n="ft_apps">アプリ一覧</a>　·　<a href="#testers" data-i18n="ft_test">テスター募集</a>　·　<a href="https://www.youtube.com/@harissa-lab" target="_blank" rel="noopener">YouTube ↗</a></span>
   </div>
 </footer>
 
